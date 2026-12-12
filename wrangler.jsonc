@@ -6,6 +6,18 @@
     "not_found_handling": "404-page"
   },
   "observability": {
-    "enabled": false
+    "enabled": false,
+    "logs": {
+      "enabled": false,
+      "invocation_logs": false,
+      "persist": false
+    },
+    "traces": {
+      "enabled": false,
+      "persist": false
+    },
+    "issues": {
+      "enabled": false
+    }
   }
 }
