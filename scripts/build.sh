@@ -7,7 +7,6 @@ source ../config
 PROJECT_ROOT=..
 SHOGIHOME_ROOT="$PROJECT_ROOT/$SHOGIHOME_DIR_NAME"
 OUT_DIR=../dist
-DOCS_DIR=../docs
 
 cd "$SHOGIHOME_ROOT"
 
