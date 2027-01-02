@@ -1,17 +1,17 @@
 {
   "abi": "shogihome-wasm-engine/1",
-  "assetBaseURL": "https://assets.shogihome.com/suisho-bm/20261003.1689b4b/",
+  "assetBaseURL": "https://assets.shogihome.com/suisho-bm/20270102.5e26d6e/",
   "module": "suisho-bm.js",
   "moduleFormat": "esm",
-  "name": "Suisho-BM 1.0.0 32WASM",
-  "author": "yaneurao, tayayan",
-  "badge": "0.5MB",
+  "name": "Suisho-BM 1.2.2 32WASM",
+  "author": "by yaneurao , tayayan",
+  "badge": "0.8MB",
   "requiresCrossOriginIsolation": true,
   "licenses": [
     {
       "spdx": "GPL-3.0-only",
       "file": "LICENSE.txt",
-      "source": "https://github.com/sunfish-shogi/Suisho-BM/tree/1689b4b83b396e48ddeebc74bee9c88767654b55"
+      "source": "https://github.com/sunfish-shogi/Suisho-BM/tree/5e26d6e45d8d4cbd3e7067af6c8e4f8a191234ad"
     }
   ],
   "options": [
@@ -40,12 +40,17 @@
       "default": 1000,
       "min": 0,
       "max": 1000000
+    },
+    {
+      "name": "HisshiFutile",
+      "type": "check",
+      "default": "false"
     }
   ],
   "presets": [
     {
       "id": "suisho-bm-wasm-v1",
-      "displayName": "水匠BM (必至探索)",
+      "displayName": "水匠BM v1.2.2 (必至探索)",
       "values": {},
       "tags": [
         "mate"
